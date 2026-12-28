@@ -79,7 +79,7 @@ The dashboard highlights six major business metrics.
 |---|---:|---|
 | Total Sales | ₹15,57,89,893.89 | SUM(Total Sales) |
 | Total Profit | ₹3,31,67,008.49 | SUM(Profit) |
-| Total Orders | 10,000 | COUNTA(Order ID) |
+| Total Orders | 10,000 | COUNT of unique Order IDs
 | Total Units Sold | 24,926 | SUM(Quantity) |
 | Average Order Value | ₹15,578.99 | Total Sales / Total Orders |
 | Profit Margin | 21.29% | (Total Profit / Total Sales) × 100 |
@@ -126,8 +126,7 @@ Based on the analyzed dataset:
 3. Total recorded profit amounts to ₹3,31,67,008.49.
 4. The overall profit margin is 21.29%.
 5. A total of 24,926 units were sold.
-6. The average order value is ₹15,578.99.
-
+6. The average recorded sales value per order is ₹15,578.99.
 ---
 
 ## 💡 7. Business Recommendations
@@ -176,7 +175,6 @@ Based on the dashboard analysis, the following recommendations can support bette
 
 ## 📁 11. Project Structure
 
-```text
 amazon-india-sales-dashboard/
 │
 ├── README.md
@@ -185,12 +183,11 @@ amazon-india-sales-dashboard/
 │   └── Amazon Sales Data India.xlsx
 │
 ├── dashboard/
-│   └── Amazon_India_Dashboard.xlsx
+│   ├── Amazon_India_Dashboard.xlsx
+│   └── Amazon_India_Sales_Dashboard.pdf
 │
 └── screenshots/
-    ├── dashboard.png
-    └── dashboard.pdf
-```
+    └── dashboard.png
 
 ---
 
