@@ -1,0 +1,124 @@
+# Amazon India Sales Dashboard
+
+## 1. Project Overview
+
+The Amazon India Sales Dashboard is an Excel-based data analytics project designed to analyze sales performance, profitability, product performance, customer orders and fulfilment operations.
+
+The project transforms raw sales data into meaningful business insights using Excel formulas, Pivot Tables, charts and an interactive dashboard.
+
+## 2. Dataset Description
+
+**Dataset Name:** Amazon Sales Data India.xlsx
+
+- Total Records: 10,000
+- Product Categories: 5
+- Products: 25
+- States: 10
+- Date Range: January 2024 – August 2026
+
+**Dataset Attributes:**
+- Order ID
+- Order Date
+- Category
+- Product
+- Quantity
+- Unit Price
+- Total Sales
+- Profit
+- Discount
+- Payment Method
+- Fulfilment Method
+- Order Status
+- Shipping State
+
+## 3. Data Preparation
+
+The dataset was used to perform sales and business performance analysis.
+
+The preparation and analysis process included:
+
+- Reviewing the available dataset columns.
+- Organizing sales and order information.
+- Using appropriate numerical and date fields for analysis.
+- Calculating sales, profit and quantity metrics.
+- Analyzing order statuses, including cancellations and returns.
+- Preparing data for Pivot Tables and dashboard visualizations.
+
+## 4. Key Performance Indicators (KPIs)
+
+The dashboard includes the following KPIs:
+
+| KPI | Value | Formula |
+|---|---:|---|
+| Total Sales | ₹15,57,89,893.89 | SUM(Total Sales) |
+| Total Profit | ₹3,31,67,008.49 | SUM(Profit) |
+| Total Orders | 10,000 | COUNTA(Order ID) |
+| Total Units Sold | 24,926 | SUM(Quantity) |
+| Average Order Value | ₹15,578.99 | Total Sales / Total Orders |
+| Profit Margin | 21.29% | (Total Profit / Total Sales) × 100 |
+
+## 5. Dashboard Visualizations
+
+The dashboard contains eight visualizations:
+
+1. Monthly Sales & Profit Trend
+2. Category-wise Sales Performance
+3. Top 10 Products by Sales
+4. Order Status Distribution
+5. Payment Method-wise Sales
+6. Profit by Payment Method
+7. Fulfilment Method-wise Sales & Profit
+8. State-wise Sales, Profit & Orders
+
+These visualizations help understand business performance across different dimensions.
+
+## 6. Key Findings
+
+1. The dataset contains 10,000 sales records covering January 2024 to August 2026.
+2. Total sales generated were ₹15,57,89,893.89.
+3. Total profit generated was ₹3,31,67,008.49.
+4. The overall profit margin was 21.29%.
+5. The dataset recorded 24,926 units sold, with an average order value of ₹15,578.99.
+
+## 7. Business Recommendations
+
+1. Monitor monthly sales and profit trends to identify changes in business performance.
+2. Evaluate category-wise and product-wise performance to improve inventory and sales planning.
+3. Monitor returned and cancelled orders to identify opportunities to improve order fulfilment and customer satisfaction.
+
+## 8. How to Use the Dashboard
+
+1. Open the Amazon India Dashboard Excel workbook.
+2. Review the KPI cards to understand overall performance.
+3. Explore the charts to analyze monthly, category-wise, product-wise and geographical performance.
+4. Use available filters, if present, to explore specific data segments.
+
+## 9. Limitations
+
+- The analysis is limited to the records available in the provided dataset.
+- The results represent the dataset and may not reflect Amazon's actual overall business performance.
+- The analysis does not include external market or competitor information.
+
+## 10. Tools and Technologies
+
+- Microsoft Excel
+- Excel Formulas
+- Pivot Tables
+- Charts and Visualizations
+- Data Analysis
+
+## 11. Project Structure
+text
+amazon-india-sales-dashboard/
+│
+├── README.md
+│
+├── data/
+│   └── Amazon Sales Data India.xlsx
+│
+├── dashboard/
+│   └── Amazon_India_Dashboard.xlsx
+│
+└── screenshots/
+    ├── dashboard.png
+    └── dashboard.pdf
